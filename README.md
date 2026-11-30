@@ -97,7 +97,8 @@ shape.
 
 ## OUTPUT:
 <img width="833" height="543" alt="Screenshot 2026-11-15 221450" src="https://github.com/user-attachments/assets/95a97e3d-8dcd-4f8c-ac9f-a9d65dccdd97" />
-<img width="833" height="543" alt="Screenshot 2026-11-15 221450" src="https://github.com/user-attachments/assets/deca7f0d-872c-4a28-bcfc-26d48dc4dcb6" />
+<img width="1108" height="771" alt="Screenshot 2026-11-15 222927" src="https://github.com/user-attachments/assets/7bcf99b5-929b-4a05-9ed6-12bdf0ab3871" />
+
 
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
